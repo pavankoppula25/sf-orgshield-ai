@@ -1,0 +1,58 @@
+{
+  "name": "sf-orgshield-ai",
+  "version": "0.1.0",
+  "description": "Security & AI risk scanner for Salesforce: scores your org's security, including Agentforce agents, Prompt Builder templates and outside AI connections, in one read-only scan.",
+  "author": "Pavan Koppula",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "oclif.manifest.json"
+  ],
+  "keywords": [
+    "salesforce",
+    "sf-plugin",
+    "sfdx-plugin",
+    "security",
+    "audit",
+    "connected-apps",
+    "permissions",
+    "agentforce",
+    "ai-security",
+    "llm-security",
+    "prompt-injection"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "tsx --test test/*.test.ts",
+    "clean": "rm -rf lib"
+  },
+  "dependencies": {
+    "@oclif/core": "^4",
+    "@salesforce/core": "^8",
+    "@salesforce/sf-plugins-core": "^12"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4",
+    "typescript": "^5"
+  },
+  "oclif": {
+    "commands": "./lib/commands",
+    "bin": "sf",
+    "topicSeparator": " ",
+    "topics": {
+      "orgshield": {
+        "description": "Audit a Salesforce org's security posture."
+      }
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pavankoppula25/sf-orgshield-ai.git"
+  }
+}

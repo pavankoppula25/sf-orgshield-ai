@@ -1,0 +1,7 @@
+node_modules/
+lib/
+*.tgz
+oclif.manifest.json
+orgshield-report*.html
+.sf/
+.sfdx/
